@@ -1,0 +1,13 @@
+[package]
+name = "constitution"
+description = "Constitution of the United States."
+repository = "https://github.com/eugenehp/constitution"
+authors = ["Eugene Hauptmann"]
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+once_cell = "1.21.3"
+
+[[example]]
+name = "demo"

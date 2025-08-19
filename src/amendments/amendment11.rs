@@ -1,0 +1,11 @@
+//! # [Eleventh Amendment](AMENDMENT11)
+//!
+//! The Judicial power of the United States shall not be construed to extend to any suit in law or equity, commenced or prosecuted against one of the United States by Citizens of another State, or by Citizens or Subjects of any Foreign State.
+use once_cell::sync::Lazy;
+
+/// # Eleventh Amendment
+///
+/// The Judicial power of the United States shall not be construed to extend to any suit in law or equity, commenced or prosecuted against one of the United States by Citizens of another State, or by Citizens or Subjects of any Foreign State.
+pub static AMENDMENT11: Lazy<&'static str> = Lazy::new(
+    || r#"The Judicial power of the United States shall not be construed to extend to any suit in law or equity, commenced or prosecuted against one of the United States by Citizens of another State, or by Citizens or Subjects of any Foreign State."#,
+);
