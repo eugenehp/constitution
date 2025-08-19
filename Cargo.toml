@@ -3,6 +3,7 @@ name = "constitution"
 description = "Constitution of the United States."
 repository = "https://github.com/eugenehp/constitution"
 authors = ["Eugene Hauptmann"]
+license = "MIT"
 version = "1.0.0"
 edition = "2024"
 
